@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        
+     function testSize(num){
+
+         if (num < 5){
+          return "tiny";
+         }else if (num < 10){
+          return "small";
+         }else if(num < 15){
+          return "midium";
+         }else if(num < 20){
+          return "large";         
+         }else{
+            return "huge";
+         }
+         return testSize;
+         }
+         console.log(testSize(7));
+         console.log(testSize(14));
+         console.log(testSize(21));
+         console.log(testSize(28));
+         console.log(testSize(35));
+        
+    </script>
+</body>
+</html>

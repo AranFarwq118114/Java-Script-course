@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        var collection = {
+            "2548":{
+                "album": "Slipprewhen wet",
+                "artist": "bon Jovi",
+                "track": [
+                "let it rock",
+                "you give love a bad name"
+                ]
+            },
+            "2468":{
+                "album":"1999",
+                "artist":"prince",
+                "track":[
+                "1999",
+                "little red corvette"
+                ]
+            },
+            "1245":{
+                "artist":"robert plamer",
+                "track":[
+                ]
+            },
+            "5439":{
+                "album":"abba gold"
+            }
+        };
+
+        var collectionCopy = JSON.parse(JSON.stringify(collection));
+
+        function updateRecords(id, prop, value){
+            if(value === ""){
+                delete collection[id][prop];
+            }
+            return collection;
+        }
+        updateRecords(5439,"artist","abba");
+    </script>
+</body>
+</html>

@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+
+        var changed = 0;
+        function change(num) {
+            return (num + 3) / 5;
+        }
+        changed = change(10);
+        console.log(changed);
+
+        var processed = 0;
+
+        function processArg(num) {
+            return (num + 3) / 5;
+        }
+        processed = processArg(7);
+        console.log(processed);
+
+/*<div id="result"></div>
+
+  var changed = 0;
+  function change(num) {
+      return (num + 3) / 5;
+  }
+  changed = change(10);
+
+  var processed = 0;
+  function processArg(num) {
+      return (num + 3) / 5;
+  }
+  processed = processArg(7);
+
+  document.getElementById("result").innerHTML = "Changed: " + changed + "<br>Processed: " + processed;
+****/
+
+    </script>
+</body>
+</html>

@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+    <script>
+        
+        // Setup
+        //Equality operators are used to compare two values. They return a Boolean value: true or false.
+        function equalityTest(myVal) {
+
+            if (myVal == 10) {
+
+                return "Equal";
+
+            }
+
+            return "Not Equal";
+
+        }
+        console.log(equalityTest(10));
+        console.log(equalityTest("10"));
+        console.log(equalityTest(12));
+
+         
+
+        function strictEqualityTest(myVal) {
+
+            if (myVal === 10) {
+
+                return "Equal";
+
+            }
+
+            return "Not Equal";
+
+        }
+        console.log(strictEqualityTest(10));
+        console.log(strictEqualityTest("10"));
+        console.log(strictEqualityTest(12));
+
+
+        //not equal operator (!=) is the opposite of the equality operator. It means "not equal to." The strict inequality operator (!==) is the logical opposite of the strict equality operator. It means "not equal value or not equal type."
+         function testNotEqual(myVal) {
+
+            if (myVal != 10) {
+
+                return "Not Equal";
+
+            }
+
+            return "Not Equal";
+
+        }
+        console.log(testNotEqual(10));
+        console.log(testNotEqual("10"));
+        console.log(testNotEqual(12));
+
+
+        //Strict inequality operator (!==) is the logical opposite of the strict equality operator. It means "not equal value or not equal type."
+         function strictNotEqualityTest(myVal) {
+
+            if (myVal !== 10) {
+
+                return "Not Equal";
+
+            }
+
+            return "Not Equal";
+
+        }
+        console.log(strictNotEqualityTest(10));
+        console.log(strictNotEqualityTest("10"));
+        console.log(strictNotEqualityTest(12));
+
+         //The greater than operator (>) compares the values of two numbers. If the number on the left is greater than the number on the right, it returns true. Otherwise, it returns false.
+         function greaterThanTest(myVal) {
+
+            if (myVal > 10) {
+
+                return "Greater";
+
+            }
+
+            return "Not Greater";
+
+        }
+        console.log(greaterThanTest(10));
+        console.log(greaterThanTest("10"));
+        console.log(greaterThanTest(12));   
+        
+        //The greater than or equal to operator (>=) compares the values of two numbers. If the number on the left is greater than or equal to the number on the right, it returns true. Otherwise, it returns false.
+
+        function greaterThanOrEqualTest(myVal) {
+
+            if (myVal >= 10) {
+
+                return "Greater or Equal";
+
+            }
+
+            return "Not Greater";
+
+        }
+        console.log(greaterThanOrEqualTest(10));
+        console.log(greaterThanOrEqualTest("10"));
+        console.log(greaterThanOrEqualTest(12));
+
+        
+        function lessThanTest(myVal) {
+
+            if (myVal < 10) {
+
+                return " Under 10";
+
+            }
+
+            return "13 or Over";
+
+        }
+        console.log(lessThanTest(10));
+        console.log(lessThanTest("10"));
+        console.log(lessThanTest(12));
+        
+
+        function lessThanOrEqualTest(myVal) {
+
+            if (myVal <= 10) {
+
+                return " Under 10";
+
+            }
+
+            return "13 or Over";
+
+        }
+        console.log(lessThanOrEqualTest(10));
+        console.log(lessThanOrEqualTest("10"));
+        console.log(lessThanOrEqualTest(12));
+
+    </script>
+</body>
+</html>

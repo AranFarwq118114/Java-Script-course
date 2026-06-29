@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        function phoneticLookup(val){
+            var result ="";
+            var lookup = {
+                "alpha":"adams",
+                "bravo":"boston",
+                "charlie":"chicago",
+                "delta":"denver",
+                "echo":"esay",
+                "foxtrot":"frank"
+            };
+            result = loookup[val];
+            return result;
+        }
+        console.log(phoneticLookup("charlie"));
+    </script>
+</body>
+</html>

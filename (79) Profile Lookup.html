@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        var contact = [
+        {
+            "firstname":"aran",
+            "lastname":"farwq",
+            "number":"07709616963",
+            "likes":["Lewa", "viloin", "camera", "our childern"]
+        },
+        {
+            "firstname":"lava",
+            "lastname":"midya",
+            "number":"07701464688",
+            "likes":["aran", "viloin", "music", "our childern"]
+        },
+        {
+            "firstname":"arina",
+            "lastname":"farwq",
+            "number":"07701342009",
+            "likes":["mukeup", "fst food", "art", "vollyball"]
+        },
+        ];
+
+        function lookupProfile (name, prop){
+          for (var i = 0; i < contact.length; i++){
+          if(contact[i].firstname === name){
+           return contact[i][prop] || "No such a property" 
+
+           }
+          }
+          return " no such contact";
+        }
+
+        var data = lookupProfile("aran", "likes");
+        console.log(data);
+    </script>
+</body>
+</html>

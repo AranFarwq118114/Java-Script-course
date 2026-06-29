@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        class SpaceShuttle{
+        constructor(targetPlant){
+            this.targetPlant = targetPlant;
+         }
+        }
+        var zeus = new SpaceShuttle('jupiter');
+        console.log(zeus.targetPlant);
+
+        function makeClass(){
+            class Vegetable{
+                constructor(name){
+                    this.name = name;
+                }
+            }
+            return Vegetable;
+        }
+        const Vegetable = makeClass();
+        const carrot = new Vegetable('carrot');
+        console.log(carrot.name);
+    </script>
+</body>
+</html>

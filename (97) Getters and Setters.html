@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        class Book{
+        constructor (author){
+            this._autor = author;
+        }
+        get writer(){
+            return this._autor;
+        }
+        set writer(updatedAuthor){
+            this._autor = updatedAuthor;
+          }
+        }
+
+        function makeClass(){
+            class Thermostat {
+                constructor(temp){
+                this._temp = 5/9 * (temp- 32);
+            }
+              get temperature(){
+                return this._temp;
+            }
+            set temperature(updatedTemp){
+                this._temp= updatedTemp;
+            }
+        }
+         return Thermostat; 
+       }
+       const Thermostat = makeClass();
+       const thermos = new Thermostat(76);
+       let temp = thermos.temperature;
+       thermos.temperature = 26;
+       temp = thermos.temperature;
+       console.log(temp);
+    </script>
+</body>
+</html>
